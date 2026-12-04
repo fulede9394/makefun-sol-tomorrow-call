@@ -29,7 +29,7 @@ function buildCall(): string {
   const parts = [
     `SOL closes ${SOL_CALL.targetDay} at ${priceLabel}.`,
     "The 3 Dec flush to $62.35 cleared weak hands on $8\u20139B volume, buyers defended $62 twice, and the bounce already retook the 7-day midpoint $69.05; with BTC bouncing off its own flush low, momentum favors one more leg up.",
-    `Wrong if SOL closes below $${SOL_CALL.invalidationLevel.toFixed(2)}.` ,
+    `Wrong if SOL closes below $${SOL_CALL.invalidationLevel.toFixed(2)}.`,
   ];
   return parts.join(" ");
 }
